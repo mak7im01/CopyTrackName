@@ -54,3 +54,7 @@
   - `{title}` — название трека
   - Пример: `{artist} - {title}` или `♫ {title} by {artist}`
 - **Использовать пользовательский формат** — включить использование пользовательского формата
+
+<img width="532" height="534" alt="CopyTrackName_1" src="https://github.com/user-attachments/assets/1443601d-3599-440f-a9f6-154d7024e93b" />
+
+<img width="532" height="72" alt="CopyTrackName_2" src="https://github.com/user-attachments/assets/35240316-6ce8-4a03-baf1-7b047c2a9ba2" />
